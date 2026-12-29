@@ -1,0 +1,1 @@
+p=process;p.stdin.on('data',d=>p.stdout.write((d+'').replace(/[a-z]/gi,c=>c>'Z'?c.toUpperCase():c.toLowerCase())))
